@@ -222,7 +222,7 @@ footer h2 { font-size: .95rem; margin-bottom: 1rem; letter-spacing: 0; }
 .cozy-credit { color: #e6cf7c; text-decoration: none; }
 footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outline-color: var(--brand); }
 
-/* Arizona details and priority-list form. */
+/* Arizona details. */
 .arizona-page > main > .container > .retreat-editions { padding: 1.1rem 0; }
 .arizona-hero { background: var(--dark); color: #faf9f6; padding: 4rem 0; }
 .arizona-hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .75fr); gap: 4.5rem; align-items: center; }
@@ -233,13 +233,12 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
 .arizona-portrait { margin: 0; }
 .arizona-portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; border-radius: var(--radius); }
 .arizona-portrait figcaption { font-size: .78rem; margin-top: .6rem; color: #c9c1ad; }
-.arizona-venue-grid, .arizona-signup-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; align-items: start; }
+.arizona-venue-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; align-items: start; }
 .arizona-venue-grid address { font-style: normal; color: var(--muted); margin-top: 1.3rem; }
-.text-link, .arizona-questions a, .priority-help a { color: #665000; font-weight: 600; }
+.text-link, .arizona-questions a { color: #665000; font-weight: 600; }
 .arizona-venue-details h3 { margin-bottom: .65rem; }
 .arizona-venue-details h3:not(:first-child) { margin-top: 2rem; }
 .arizona-venue-details p { color: var(--muted); }
-.arizona-signup-section { background: var(--soft); }
 .room-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; max-width: 900px; }
 .room-option { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem; }
 .room-option h3 { font-size: 1.15rem; margin-bottom: .5rem; }
@@ -290,31 +289,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
 .arizona-facts > div { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid #cfc7b4; }
 .arizona-facts dt { font-size: .85rem; color: var(--muted); }
 .arizona-facts dd { font-size: .95rem; font-weight: 700; margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
-.interest-count { font-weight: 600; }
-.priority-form-wrap { background: #fff; border-radius: var(--radius); padding: 2rem; }
-.priority-form-wrap h3 { margin-bottom: .8rem; }
-.priority-form-wrap p { font-size: .88rem; }
-.priority-form-wrap fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
-.priority-name-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.priority-form-wrap label { display: block; font-weight: 600; font-size: .85rem; margin: 1rem 0 .4rem; }
-.priority-form-wrap input:not([type="checkbox"]) { width: 100%; min-height: 48px; border: 1px solid #948b72; color: var(--ink); background: #fff; padding: .7rem .8rem; border-radius: 6px; caret-color: var(--focus); }
-.priority-form-wrap .priority-consent { display: flex; align-items: flex-start; gap: .65rem; font-size: .8rem; font-weight: 400; margin: 1.2rem 0; }
-.priority-consent input { width: 18px; height: 18px; flex-shrink: 0; margin: .2rem 0 0; accent-color: var(--focus); }
-.priority-form-wrap .btn { width: 100%; }
-.priority-form-wrap button:disabled, .priority-form-wrap fieldset:disabled button { opacity: .6; cursor: wait; }
 .form-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.priority-help { color: var(--muted); overflow-wrap: anywhere; margin: 1.2rem 0 0; }
-#priority-status:empty { margin: 0; }
-#priority-status:not(:empty) { padding: 1rem 0 0; font-weight: 600; }
-#priority-status.is-error { color: #a51e19; }
-.priority-success { text-align: center; padding: .5rem 0 1rem; }
-.priority-success-badge { display: grid; place-items: center; width: 64px; height: 64px; margin: 0 auto 1.1rem; border-radius: 50%; background: var(--brand); color: var(--dark); box-shadow: 0 0 0 8px rgba(245, 197, 24, .22); animation: success-pop .6s cubic-bezier(.2, 1.4, .4, 1) both; }
-.priority-success h3 { font-size: clamp(1.6rem, 3vw, 2rem); margin-bottom: .4rem; }
-.priority-success h3:focus { outline: none; }
-.priority-success .priority-success-lead { font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: .8rem; }
-.priority-success p { color: var(--muted); max-width: 42ch; margin-inline: auto; }
-.priority-success .priority-success-meta { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--focus); margin: 1.1rem auto 1.4rem; }
-.priority-success .btn { width: auto; }
 @keyframes success-pop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 .confetti-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 9999; }
 .arizona-questions { max-width: 800px; }
@@ -517,6 +492,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
 .az-box-gold { border: 2px solid var(--brand); box-shadow: 0 0 28px rgba(245, 197, 24, .16); }
 .az-box-label { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: #c9c1ad; margin-bottom: .45rem; }
 .az-box-value { font-size: 1.6rem; font-weight: 800; color: var(--brand); margin: 0; font-variant-numeric: tabular-nums; }
+.az-box-note { margin: .5rem 0 0; font-size: .8rem; color: #c9c1ad; }
 .az-box-value small { font-size: .85rem; font-weight: 500; color: #c9c1ad; }
 .az-countdown { display: flex; justify-content: center; align-items: flex-start; gap: .35rem; }
 .az-countdown div { min-width: 3.2rem; }
@@ -676,7 +652,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
   .retreat-includes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid { gap: 2.5rem; }
   .arizona-hero-grid { gap: 2.5rem; }
-  .arizona-signup-grid, .arizona-venue-grid { gap: 2rem; }
+  .arizona-venue-grid { gap: 2rem; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
   .foot-brand { grid-column: 1 / -1; }
 }
@@ -709,10 +685,9 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
   .appt-intro-text .about-body { grid-column: 1 / -1; font-size: .9rem; }
   .about-commitment, .testimonials-grid { grid-template-columns: 1fr; gap: 2rem; }
   .arizona-hero { padding: 3rem 0; }
-  .arizona-hero-grid, .arizona-signup-grid, .arizona-venue-grid { grid-template-columns: 1fr; }
+  .arizona-hero-grid, .arizona-venue-grid { grid-template-columns: 1fr; }
   .arizona-portrait { max-width: 350px; }
   .arizona-portrait img { aspect-ratio: 1; }
-  .priority-form-wrap { padding: 1.5rem; }
   .room-options { grid-template-columns: 1fr; gap: 1rem; }
   .room-option { padding: 1.5rem; }
   .arizona-facts dd { font-size: .9rem; }
@@ -734,8 +709,6 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
   .appt-intro-photo { width: 150px; }
   .cal-tab-btns { flex-wrap: nowrap; gap: .4rem; }
   .cal-tab-btn { flex: 1; padding: .75rem .55rem; font-size: .8rem; }
-  .priority-name-row { grid-template-columns: 1fr; gap: 0; }
-  .priority-form-wrap { padding: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -753,7 +726,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
  <a class="brand brand-link" href="/index.html" aria-label="Dr. Alicia home"><img src="data:image/avif;base64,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" alt="" class="logo" width="165" height="165" decoding="async"></a>
  <nav class="site-nav" aria-label="Main navigation"><a href="#journey">The Experience</a><a href="#meet">Dr. Alicia</a><a href="#venue">The Setting</a><a href="#included">What’s Included</a><a href="#reserve">Rooms &amp; Pricing</a><a href="#questions">FAQ</a></nav>
  <div class="nav-actions"><a class="btn btn-sm" href="#reserve">Reserve</a>
- <details class="mobile-menu"><summary>Menu <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Mobile navigation"><a href="#journey">The Experience</a><a href="#meet">Meet Dr. Alicia</a><a href="#venue">The Setting</a><a href="#included">What’s Included</a><a href="#reserve">Rooms &amp; Pricing</a><a href="#priority-list">Priority List</a><a href="#questions">FAQ</a><a href="/index.html#retreat">All Retreats</a><a href="/index.html#ebooks">eBooks</a></nav></details></div>
+ <details class="mobile-menu"><summary>Menu <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Mobile navigation"><a href="#journey">The Experience</a><a href="#meet">Meet Dr. Alicia</a><a href="#venue">The Setting</a><a href="#included">What’s Included</a><a href="#reserve">Rooms &amp; Pricing</a><a href="#questions">FAQ</a><a href="/index.html#retreat">All Retreats</a><a href="/index.html#ebooks">eBooks</a></nav></details></div>
  </div></header><main id="main">
     <section class="az-hero" id="az-hero" aria-labelledby="az-title">
       <img class="az-hero-bg" src="/src/arizona/civana-mountain-sunset-1200.jpg" srcset="/src/arizona/civana-mountain-sunset-640.jpg 640w, /src/arizona/civana-mountain-sunset-1200.jpg 1200w" sizes="100vw" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
@@ -776,6 +749,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
           <div class="az-box az-box-gold">
             <p class="az-box-label">Only 12 spots</p>
             <p class="az-box-value">From $4,500 <small>per person</small></p>
+            <p class="az-box-note">Payment plans and Klarna available</p>
           </div>
           <div class="az-box">
             <p class="az-box-label">Retreat begins</p>
@@ -974,7 +948,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
               </div>
               <div class="az-package-buy">
                 <div class="az-prices">
-                  <h4>Pay in full</h4>
+                  <h4>Room prices</h4>
                   <div class="az-price-row" id="room-single"><div><strong>Single Room</strong><small>Private room for one guest</small></div><span class="az-price">$5,500</span></div>
                   <div class="az-price-row" id="room-double"><div><strong>Double Room</strong><small>Per person, sharing with a roommate</small></div><span class="az-price">$4,500</span></div>
                 </div>
@@ -982,7 +956,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
                   <a class="btn btn-lg" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6871992" target="_blank" rel="noopener noreferrer" data-room="Single Room" data-price="5500" aria-describedby="room-single">Reserve My Single Room</a>
                   <a class="btn btn-lg btn-outline" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6958895" target="_blank" rel="noopener noreferrer" data-room="Double Room" data-price="4500" aria-describedby="room-double">Reserve My Double Room</a>
                 </div>
-                <p class="az-secure"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Secure checkout through Teachable</p>
+                <p class="az-secure"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Secure checkout through Teachable · Payment plans and Klarna available</p>
                 <p class="az-ask">Not sure which room is right for you? <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">Ask Yaya</a> before you book.</p>
               </div>
             </div>
@@ -991,7 +965,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
             <div class="az-info">
               <h3>How booking works</h3>
               <ol>
-                <li>Choose your room above and pay in full through the secure Teachable checkout.</li>
+                <li>Choose your room above. At the secure Teachable checkout, pay in full, choose a payment plan, or pay over time with Klarna.</li>
                 <li>Dr. Alicia’s team reserves your room at CIVANA for you. The payment link does not book the room itself.</li>
                 <li>Sharing a double room? After you both pay, email <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">yaya@coachingwithdralicia.org</a> with your roommate’s name so you are placed together.</li>
               </ol>
@@ -1009,54 +983,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
         </div>
       </div>
     </section>
-<section class="section arizona-signup-section" id="priority-list" aria-labelledby="priority-heading">
-      <div class="container arizona-signup-grid">
-        <div class="arizona-signup-copy">
-          <p class="az-eyebrow">Stay in the loop</p>
-          <h2 id="priority-heading">Not ready to book yet?</h2>
-          <p class="lead">Join the Arizona priority list for retreat details and updates from Dr. Alicia’s team.</p>
-          <dl class="arizona-facts">
-            <div><dt>Dates</dt><dd>May 13–17, 2027</dd></div>
-            <div><dt>Registration</dt><dd>Open now</dd></div>
-          </dl>
-          <p id="interest-count" class="interest-count" hidden aria-live="polite"></p>
-          <p class="muted">Joining the priority list is free and does not reserve a retreat spot. Your spot is confirmed only after payment.</p>
-          <p><a class="text-link" href="#reserve">Ready now? Choose your room →</a></p>
-        </div>
-        <div class="priority-form-wrap">
-          <div id="priority-form-panel">
-          <h3>Your Arizona priority-list request</h3>
-          <p id="form-instructions">Share your details below to prepare an email to the retreat team. Send the email to request your place on the list.</p>
-          <form id="priority-form" aria-describedby="form-instructions" action="#priority-list" method="post">
-            <fieldset id="priority-fields" disabled>
-              <legend class="sr-only">Your contact details</legend>
-              <div class="priority-name-row">
-                <div><label for="first-name">First Name</label><input id="first-name" name="firstName" autocomplete="given-name" maxlength="80" required></div>
-                <div><label for="last-name">Last Name</label><input id="last-name" name="lastName" autocomplete="family-name" maxlength="80" required></div>
-              </div>
-              <label for="email">Email Address</label>
-              <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
-              <div class="form-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-              <label class="priority-consent"><input type="checkbox" name="consent" value="true" required><span>I’d like to receive Arizona retreat updates from Dr. Alicia’s team. I can ask to be removed at any time.</span></label>
-              <button class="btn" id="priority-submit" type="submit">Prepare Signup Email</button>
-            </fieldset>
-          </form>
-          <p id="priority-status" role="status" aria-live="polite" tabindex="-1"></p>
-          <p id="email-draft-wrap" hidden><a id="email-draft" class="btn" href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">Open Email Draft</a></p>
-          </div>
-          <div id="priority-success" class="priority-success" hidden>
-            <div class="priority-success-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
-            <h3 id="priority-success-title" tabindex="-1">Congratulations!</h3>
-            <p class="priority-success-lead">You’re on the Desert BLOOM priority list.</p>
-            <p>You’ll receive retreat details and updates from Dr. Alicia’s team. Keep an eye on your inbox. When you’re ready, you can <a class="text-link" href="#reserve">reserve your room</a>.</p>
-            <p class="priority-success-meta">May 13–17, 2027 · CIVANA Wellness Resort &amp; Spa · Carefree, Arizona</p>
-            <button type="button" class="btn btn-ghost" id="priority-again">Add someone else</button>
-          </div>
-          <p class="priority-help">Questions or trouble with the form? Email <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">yaya@coachingwithdralicia.org</a> or call Yaya at <a href="tel:+15039950491">(503) 995-0491</a>.</p>
-          <noscript><p>Email your first name, last name, and email address to <a href="mailto:yaya@coachingwithdralicia.org?subject=Arizona%20Retreat%20Priority%20List" target="_blank" rel="noopener noreferrer">the retreat team</a> to request priority-list signup.</p></noscript>
-        </div>
-      </div>
-    </section>
+
     <section class="section az-faq-section" id="questions" aria-labelledby="questions-heading">
       <div class="container">
         <header class="az-head">
@@ -1065,7 +992,7 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
           <p class="lead">Everything you need to know about the retreat.</p>
         </header>
         <div class="az-faq">
-          <details><summary>How do I reserve my spot?</summary><p>Choose a Single or Double Room under <a href="#reserve">Rooms &amp; pricing</a> and pay in full through the secure Teachable checkout. The payment links are for payment only: once you have paid, Dr. Alicia’s team reserves your room at CIVANA for you. Your spot is confirmed only after payment.</p></details>
+          <details><summary>How do I reserve my spot?</summary><p>Choose a Single or Double Room under <a href="#reserve">Rooms &amp; pricing</a> and pay through the secure Teachable checkout, in full, with a payment plan, or with Klarna. The payment links are for payment only: once you have paid, Dr. Alicia’s team reserves your room at CIVANA for you. Your spot is confirmed only after payment.</p></details>
           <details><summary>How much is the retreat?</summary><p>A single room is $5,500. A double room is $4,500 per person. Both include everything listed under <a href="#included">What every guest receives</a>. <a href="#reserve">Choose your room →</a></p></details>
           <details><summary>What is included in my package?</summary><p>Four nights at CIVANA Wellness Resort &amp; Spa, two days of Dr. Alicia’s Signature Healing Experience with a workbook/journal, a private sound bath, six meals, a $150 CIVANA resort credit, a welcome gift, the Alignment Ceremony, and a private community with a 90-day integration journey.</p></details>
           <details><summary>Are meals included?</summary><p>Six meals are included: a welcome dinner from Dr. Alicia, two breakfasts, two lunches, and a plated closing dinner. Other meals are on your own, so you can enjoy CIVANA’s dining at your own pace.</p></details>
@@ -1075,9 +1002,8 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
           <details><summary>How many guests will attend?</summary><p>The retreat is limited to 12 spots, so the group stays small and every guest is seen and supported. Your spot is confirmed only after you pay for a room.</p></details>
           <details><summary>I’m traveling solo. Is this retreat for me?</summary><p>Absolutely. The group is intentionally small and the experience is designed for connection. You may arrive alone, but you won’t feel alone.</p></details>
           <details><summary>What if I want to bring a friend or family member?</summary><p>We’d love to have them join you. To share a room, each of you pays with the Double Room link. Then email <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">yaya@coachingwithdralicia.org</a> with both names so the team can place you in the same room.</p></details>
-          <details><summary>Is a payment plan available?</summary><p>Rooms are currently paid in full through the links above. If you have questions about payment, email <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">yaya@coachingwithdralicia.org</a> or call Yaya at <a href="tel:+15039950491">(503) 995-0491</a>.</p></details>
+          <details><summary>Is a payment plan available?</summary><p>Yes. When you choose your room, the Teachable checkout lets you pay in full, choose a payment plan, or pay over time with Klarna. If you have questions about payment, email <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">yaya@coachingwithdralicia.org</a> or call Yaya at <a href="tel:+15039950491">(503) 995-0491</a>.</p></details>
           <details><summary>When is the full schedule released?</summary><p>You can see the day-by-day plan under <a href="#itinerary">Your five days in the desert</a>. Itinerary details may be refined before the retreat.</p></details>
-          <details><summary>Does joining the priority list guarantee a spot?</summary><p>No. There are only 12 spots. Joining the priority list is not a booking or payment; your spot is confirmed only after you pay for a room.</p></details>
         </div>
         <div class="az-help">
           <p>Still have questions? We’re here to help.</p>
@@ -1105,205 +1031,6 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
  <nav class="footer-nav" aria-label="Explore the website"><h2>Explore</h2><a href="/index.html#ventures">Therapy &amp; Coaching</a><a href="/index.html#retreat">Wellness Retreats</a><a href="/index.html#products">Self-Care Shop</a><a href="/index.html#ebooks">eBooks</a></nav>
  <div class="footer-contact"><h2>Get in touch</h2><a href="tel:+18327361443" target="_blank" rel="noopener noreferrer">(832) 736-1443</a><a href="mailto:yasmeen@coachingwithdralicia.com" target="_blank" rel="noopener noreferrer">yasmeen@coachingwithdralicia.com</a><p>Product support</p><a href="mailto:support@healingwithdralicia.com" target="_blank" rel="noopener noreferrer">support@healingwithdralicia.com</a></div>
  </div><div class="container footer-bottom"><p>© 2026 Dr. Alicia · All rights reserved</p><a href="/disclaimer.html">Medical &amp; Coaching Disclaimer</a><a class="cozy-credit" href="https://cozydigital.org" target="_blank" rel="noopener noreferrer">Powered by Cozy Digital <span aria-hidden="true">↗</span></a></div></footer><script>(function(){
-// Public settings only. Never put API keys, sheet IDs, or attendee data here.
-const config = Object.freeze({
-  // Deployed Apps Script /exec URL; see integrations/priority-list/README.md.
-  // Empty keeps the form in explicitly labeled email-request mode.
-  priorityListEndpoint: 'https://script.google.com/macros/s/AKfycbyUcpVH0wRfcFjvXpMXsA0M_gCp6WQ_tbo2ignZEZlvO48ILvvfrzfAS71N_0cW4hdF_w/exec',
-  contactEmail: 'yaya@coachingwithdralicia.org',
-});
-
-const form = document.getElementById('priority-form');
-const fields = document.getElementById('priority-fields');
-const submit = document.getElementById('priority-submit');
-const status = document.getElementById('priority-status');
-const draftWrap = document.getElementById('email-draft-wrap');
-const count = document.getElementById('interest-count');
-const formPanel = document.getElementById('priority-form-panel');
-const success = document.getElementById('priority-success');
-const successTitle = document.getElementById('priority-success-title');
-const endpoint = config.priorityListEndpoint;
-let pendingRequest = null;
-let submitting = false;
-
-function setStatus(message, isError = false) {
-  status.textContent = message;
-  status.classList.toggle('is-error', isError);
-  status.focus({ preventScroll: true });
-}
-
-async function request(options = {}) {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 15000);
-  try {
-    const response = await fetch(endpoint, { ...options, signal: controller.signal, credentials: 'omit', cache: 'no-store' });
-    if (!response.ok) throw new Error('Request unavailable');
-    const data = await response.json();
-    if (data.ok !== true) throw new Error('Request not confirmed');
-    return data;
-  } finally { clearTimeout(timer); }
-}
-
-async function refreshCount() {
-  if (!endpoint) return;
-  try {
-    const data = await request();
-    if (!Number.isSafeInteger(data.interestCount) || data.interestCount < 0) {
-      count.hidden = true;
-      return;
-    }
-    const noun = data.interestCount === 1 ? 'person has' : 'people have';
-    count.textContent = `${data.interestCount} ${noun} joined the interest list.`;
-    count.hidden = false;
-  } catch { count.hidden = true; }
-}
-
-fields.disabled = false;
-if (endpoint) {
-  document.getElementById('form-instructions').textContent = 'Enter your contact details to join the Arizona retreat priority list. All fields are required.';
-  submit.textContent = 'Join the Priority List';
-  refreshCount();
-}
-
-form.addEventListener('input', () => {
-  draftWrap.hidden = true;
-  status.textContent = '';
-});
-
-// Brand-colored confetti from the top of the screen. Skipped for reduced motion.
-function celebrate() {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const canvas = document.createElement('canvas');
-  const ctx = canvas.getContext && canvas.getContext('2d');
-  if (!ctx) return;
-  canvas.className = 'confetti-canvas';
-  canvas.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(canvas);
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  let width = 0;
-  let height = 0;
-  const resize = () => {
-    width = window.innerWidth;
-    height = window.innerHeight;
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  };
-  resize();
-  window.addEventListener('resize', resize);
-  const colors = ['#f5c518', '#ecd27b', '#d4a80f', '#ffe27a', '#886200', '#1a1810'];
-  const pieces = Array.from({ length: width < 600 ? 130 : 220 }, () => ({
-    x: Math.random() * width,
-    y: -20 - Math.random() * height * 0.7,
-    w: 6 + Math.random() * 6,
-    h: 9 + Math.random() * 9,
-    vx: -1 + Math.random() * 2,
-    vy: 2 + Math.random() * 3,
-    spin: -0.15 + Math.random() * 0.3,
-    angle: Math.random() * Math.PI * 2,
-    sway: Math.random() * Math.PI * 2,
-    round: Math.random() < 0.25,
-    color: colors[Math.floor(Math.random() * colors.length)],
-  }));
-  const duration = 4200;
-  const start = performance.now();
-  const frame = now => {
-    const elapsed = now - start;
-    ctx.clearRect(0, 0, width, height);
-    ctx.globalAlpha = elapsed > duration - 900 ? Math.max(0, (duration - elapsed) / 900) : 1;
-    for (const p of pieces) {
-      p.sway += 0.05;
-      p.x += p.vx + Math.sin(p.sway) * 0.9;
-      p.y += p.vy;
-      p.vy = Math.min(p.vy + 0.03, 6.5);
-      p.angle += p.spin;
-      ctx.save();
-      ctx.translate(p.x, p.y);
-      ctx.rotate(p.angle);
-      ctx.fillStyle = p.color;
-      if (p.round) {
-        ctx.beginPath();
-        ctx.arc(0, 0, p.w / 2, 0, Math.PI * 2);
-        ctx.fill();
-      } else {
-        ctx.scale(1, Math.cos(p.sway * 1.6));
-        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
-      }
-      ctx.restore();
-    }
-    if (elapsed < duration) {
-      requestAnimationFrame(frame);
-    } else {
-      window.removeEventListener('resize', resize);
-      canvas.remove();
-    }
-  };
-  requestAnimationFrame(frame);
-}
-
-function showSuccess(firstName) {
-  formPanel.hidden = true;
-  successTitle.textContent = firstName ? `Congratulations, ${firstName}!` : 'Congratulations!';
-  success.hidden = false;
-  successTitle.focus({ preventScroll: true });
-  success.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  celebrate();
-}
-
-document.getElementById('priority-again').addEventListener('click', () => {
-  success.hidden = true;
-  formPanel.hidden = false;
-  status.textContent = '';
-  document.getElementById('first-name').focus();
-});
-
-form.addEventListener('submit', async event => {
-  event.preventDefault();
-  if (submitting || !form.reportValidity()) return;
-  const values = new FormData(form);
-  const firstName = String(values.get('firstName') || '').trim();
-  const lastName = String(values.get('lastName') || '').trim();
-  const email = String(values.get('email') || '').trim();
-  if (!firstName || !lastName) {
-    setStatus('Please enter both your first and last name.', true);
-    return;
-  }
-  if (values.get('website')) return;
-  if (!endpoint) {
-    const body = `Please add me to the Desert BLOOM Wellness Retreat priority list.\n\nFirst Name: ${firstName}\nLast Name: ${lastName}\nEmail Address: ${email}\n\nI agree to receive Arizona retreat updates. I understand this request does not reserve a retreat spot.`;
-    document.getElementById('email-draft').href = `mailto:${config.contactEmail}?subject=${encodeURIComponent('Desert BLOOM Retreat Priority List')}&body=${encodeURIComponent(body)}`;
-    draftWrap.hidden = false;
-    setStatus('Your email draft is ready. Open it and send it to the retreat team to request signup. Your details have not been submitted yet.');
-    return;
-  }
-  // Keep the same token when retrying an uncertain submission. No contact data
-  // is written to browser storage, analytics, query strings, or the repository.
-  const fingerprint = JSON.stringify([firstName, lastName, email.toLowerCase()]);
-  if (!pendingRequest || pendingRequest.fingerprint !== fingerprint) {
-    pendingRequest = { fingerprint, id: crypto.randomUUID() };
-  }
-  const body = new URLSearchParams({ firstName, lastName, email, website: '', consent: 'true', requestId: pendingRequest.id });
-  submitting = true;
-  fields.disabled = true;
-  form.setAttribute('aria-busy', 'true');
-  submit.textContent = 'Submitting…';
-  try {
-    await request({ method: 'POST', body });
-    form.reset();
-    pendingRequest = null;
-    status.textContent = '';
-    showSuccess(firstName);
-    refreshCount();
-  } catch {
-    setStatus('Something went wrong on our end and your signup didn’t go through. Your details are still here, so please try again. If it keeps happening, call or email Yaya below.', true);
-  } finally {
-    submitting = false;
-    fields.disabled = false;
-    form.removeAttribute('aria-busy');
-    submit.textContent = 'Join the Priority List';
-  }
-});
-
 // Live countdown to the first retreat day (Arizona stays on UTC-7 all year).
 const countdown = document.getElementById('az-countdown');
 if (countdown) {
@@ -1331,7 +1058,7 @@ if (stickyBar && 'IntersectionObserver' in window) {
     entries.forEach(entry => { if (entry.isIntersecting) inView.add(entry.target); else inView.delete(entry.target); });
     stickyBar.classList.toggle('is-visible', inView.size === 0);
   });
-  ['az-hero', 'reserve', 'priority-list', 'az-closing', 'contact']
+  ['az-hero', 'reserve', 'az-closing', 'contact']
     .map(id => document.getElementById(id)).filter(Boolean).forEach(el => observer.observe(el));
 }
 
@@ -1341,7 +1068,6 @@ document.querySelectorAll('a[data-room]').forEach(link => link.addEventListener(
   const price = Number(link.dataset.price);
   window.gtag('event', 'begin_checkout', { currency: 'USD', value: price, items: [{ item_name: `Desert BLOOM ${link.dataset.room}`, price }] });
 }));
-
 })();</script>
 <script>(function(){
 // Native details keeps navigation available before JavaScript loads.

@@ -180,7 +180,7 @@ line with a padlock under the buttons covers this.
 
 ## What needs a team decision (most likely impact first)
 
-1. **Deposit or payment plan.** For example, a $1,000 deposit with the balance
+1. **Deposit or payment plan.** *(Update Dec 7: payment plans and Klarna are offered at the Arizona checkout, and the page now says so. A deposit option is still open.)* For example, a $1,000 deposit with the balance
    due by a set date, or three monthly payments. Rest Is Wealth uses a
    $1,000 "priority reservation" at the same price. Teachable supports
    payment plans (Costa Rica used them), so this needs new Teachable

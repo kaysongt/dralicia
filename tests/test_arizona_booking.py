@@ -42,7 +42,7 @@ class ArizonaBookingTests(unittest.TestCase):
 
     def test_sections_follow_the_original_landing_page_order(self):
         ids = ['az-hero', 'journey', 'bloom', 'meet', 'venue', 'included', 'itinerary',
-               'reserve', 'priority-list', 'questions', 'az-closing']
+               'reserve', 'questions', 'az-closing']
         positions = [self.page.index(f'id="{i}"') for i in ids]
         self.assertEqual(positions, sorted(positions))
         for i in ids:
@@ -104,14 +104,13 @@ class ArizonaBookingTests(unittest.TestCase):
         visible = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', self.page, flags=re.S)
         self.assertNotIn('—', visible)
 
-    def test_inline_script_and_config_match_module_copies(self):
-        module = (ROOT / 'src/arizona-retreat.js').read_text()
-        body = module.split("import { retreatConfig as config } from './retreat-config.js';\n", 1)[1].strip()
-        self.assertIn(body, self.page)
-        inline = re.search(r'const config = Object\.freeze\(\{(.*?)\}\);', self.page, re.S).group(1)
-        config = (ROOT / 'src/retreat-config.js').read_text()
-        config = re.search(r'Object\.freeze\(\{(.*?)\}\);', config, re.S).group(1)
-        self.assertEqual(inline.strip(), config.strip())
+    def test_inline_script_matches_module_copy(self):
+        module = (ROOT / 'src/arizona-retreat.js').read_text().strip()
+        self.assertIn(module, self.page)
+
+    def test_priority_list_is_gone(self):
+        for text in ('priority-list', 'priority-form', 'Priority List', 'priorityListEndpoint', 'script.google.com'):
+            self.assertNotIn(text, self.page)
 
 
 if __name__ == '__main__':
