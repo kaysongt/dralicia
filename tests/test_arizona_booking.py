@@ -55,6 +55,19 @@ class ArizonaBookingTests(unittest.TestCase):
         self.assertGreaterEqual(self.page.count('href="#reserve"'), 8)
         self.assertIn('href="/arizona-retreat.html#reserve">Reserve My Room</a>', self.home)
 
+    def test_twelve_spot_limit_is_shown_consistently(self):
+        for marker, end in [('<a class="announcement-link" href="#reserve">', '</a>'),
+                            ('<section class="az-details"', '</section>'),
+                            ('<section class="az-band"', '</section>'),
+                            ('<div class="az-package-head">', '<div class="az-package-body">'),
+                            ('<a class="az-sticky" id="az-sticky"', '</a>'),
+                            ('<section class="section az-faq-section" id="questions"', '</section>')]:
+            self.assertIn('12 spots', section(self.page, marker, end), marker)
+        self.assertIn('How many guests will attend?', self.page)
+        self.assertGreaterEqual(self.home.count('12 spots'), 3)
+        for text in (self.page, self.home):
+            self.assertEqual(set(re.findall(r'(\d+) (?:spots|guests)', text)), {'12'})
+
     def test_prices_match_everywhere_they_appear(self):
         faq = section(self.page, '<section class="section az-faq-section" id="questions"')
         self.assertIn('A single room is $5,500. A double room is $4,500 per person.', faq)

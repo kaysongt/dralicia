@@ -14,7 +14,7 @@ and read section by section; this table records what carried over.
 | Meet Dr. Alicia: photo, credentials, bio, stat tiles, quote, "20+ years" badge | `#meet` | Uses `src/arizona/dr-alicia-*.jpg` (crops of `src/dralicia-about.jpg`) |
 | Six icon cards + "Real moments" photo strip | `#venue`, gallery, `#included` | Eight icon cards for the eight published inclusions |
 | (schedule appeared only in the FAQ) | `#itinerary` | Existing day-by-day plan, restyled |
-| Urgency band: spots, early bird, "Secure your spot" | `.az-band` | No guest count shown (removed earlier at the client's request) |
+| Urgency band: spots, early bird, "Secure your spot" | `.az-band` | Shows "Only 12 spots" (capacity confirmed Dec 7, 2026; the guest count had been hidden since October) |
 | "Choose Your Experience": sticky intro, tier cards, price table, pay buttons, info cards | `#reserve` | One package (no VIP tier); Single $5,500, Double $4,500 per person |
 | "Not ready to pay in full?" retainer box | `#priority-list` | Arizona has no retainer; the priority list covers people not ready to pay |
 | FAQ accordion + "Still have questions?" contact | `#questions` | 12 questions; contact is Yaya, not the Costa Rica discovery-call number |

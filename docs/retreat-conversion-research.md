@@ -173,6 +173,10 @@ line with a padlock under the buttons covers this.
   and the main gold buttons get a soft glow on hover with a mouse. Motion is
   switched off for visitors who ask their device to reduce motion.
 - On the homepage, "Reserve Your Room" became **Reserve My Room**.
+- **Only 12 spots** (confirmed Dec 7, 2026) now shows in the announcement
+  bars, the event strip, the urgency band, the package card, the booking
+  bar, a new FAQ answer and the homepage. This is real scarcity, so it is
+  safe to state plainly.
 
 ## What needs a team decision (most likely impact first)
 
@@ -185,8 +189,11 @@ line with a padlock under the buttons covers this.
    (first name, a short quote, and a photo if they agree).
 3. **A real early-bird deadline**, if the team wants one: a set price until a
    set date, shown with the date.
-4. **Rooms left**, only if the CIVANA room block is small and the count is kept
-   up to date.
+4. **Spots left.** The retreat has 12 spots. Showing "8 of 12 spots left" as
+   they fill is honest and stronger than a fixed number, but only if someone
+   updates it every time a spot sells. Teachable can also cap each product
+   and show remaining enrollments; with two products (single and double),
+   the caps must be set so combined sales cannot pass 12.
 5. **Cancellation wording or policy.** Either keep the current policy but lead
    with transfer or credit, or allow a refund minus a deposit until a date,
    as TherapyWell does.

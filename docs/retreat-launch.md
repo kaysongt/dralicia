@@ -5,6 +5,7 @@
 - Permanent homepage Arizona banner; both retreat editions are accessible on mobile and desktop.
 - Arizona details and priority-list URL: https://draliciawatkins.com/arizona-retreat.html#priority-list
 - Desert BLOOM Wellness Retreat, May 13–17, 2027 at CIVANA, Carefree, AZ. Event capacity: 12 guests.
+- Capacity (confirmed Dec 7, 2026): **only 12 spots**. Shown in both announcement bars, the event strip, the urgency band, the package card, the booking bar, the FAQ and the homepage retreat feature. If the number changes or the retreat sells out, change them together.
 - Price (confirmed by the retreat team, Dec 7, 2026): **Single Room $5,500; Double Room $4,500 per person.** Shown in the Arizona page’s “Choose your room” section (`#reserve`), the event strip and phone booking bar (“From $4,500”), the FAQ, and the homepage retreat feature. Change them together.
 - Page layout follows the original retreat landing page; see `docs/retreat-page-structure.md` for the section map and the items to confirm before launch.
 - Arizona contact: yaya@coachingwithdralicia.org, (503) 995-0491 (call). Yasmeen’s (832) 736-1443 stays in the site footer only.
