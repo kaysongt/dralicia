@@ -5,7 +5,8 @@
 - Permanent homepage Arizona banner; both retreat editions are accessible on mobile and desktop.
 - Arizona details and priority-list URL: https://draliciawatkins.com/arizona-retreat.html#priority-list
 - Desert BLOOM Wellness Retreat, May 13–17, 2027 at CIVANA, Carefree, AZ. Event capacity: 12 guests.
-- Price (confirmed by the retreat team, Dec 7, 2026): **Single Room $5,500; Double Room $4,500 per person.** Shown in the Arizona page’s “Reserve your place” section (`#reserve`), its FAQ, and the homepage retreat feature. Change all three together.
+- Price (confirmed by the retreat team, Dec 7, 2026): **Single Room $5,500; Double Room $4,500 per person.** Shown in the Arizona page’s “Choose your room” section (`#reserve`), the event strip and phone booking bar (“From $4,500”), the FAQ, and the homepage retreat feature. Change them together.
+- Page layout follows the original retreat landing page; see `docs/retreat-page-structure.md` for the section map and the items to confirm before launch.
 - Arizona contact: yaya@coachingwithdralicia.org, (503) 995-0491 (call). Yasmeen’s (832) 736-1443 stays in the site footer only.
 - Existing Costa Rica dates, pricing, reservation links, appointment embeds, and shopping integrations are preserved.
 - Both pages link to https://cozydigital.org.
@@ -26,7 +27,7 @@ Supplied by Yasmeen. They take payment only; the team reserves each guest’s CI
 | Single Room | $5,500 | https://coachingwithdralicia.teachable.com/purchase?product_id=6871992 |
 | Double Room | $4,500 per person | https://coachingwithdralicia.teachable.com/purchase?product_id=6958895 |
 
-The links are plain anchors in `arizona-retreat.html` (no JavaScript toggle). Double-room guests each pay separately, then email Yaya their roommate’s name. The priority-list form stays on the page for visitors not ready to book.
+The links are plain anchors in the `#reserve` section of `arizona-retreat.html` (no JavaScript toggle). Double-room guests each pay separately, then email Yaya their roommate’s name. The priority-list form follows the pricing section for visitors not ready to book.
 
 **Before launch:** the Arizona Retreat product was still in draft on Dec 7, and both links returned 404 until Yasmeen switches it to Published on Teachable. After publishing, open each link and confirm the product name and price on the checkout page.
 
