@@ -47,8 +47,8 @@ reserves rooms in the backend:
 
 | Button | Product ID | Price |
 | --- | --- | --- |
-| Pay for a Single Room | `6871992` | $5,500 |
-| Pay for a Double Room | `6958895` | $4,500 per person |
+| Reserve My Single Room | `6871992` | $5,500 |
+| Reserve My Double Room | `6958895` | $4,500 per person |
 
 Both returned 404 on Dec 7 because the product was still in draft; they
 should open checkout once it is set to Published in Teachable.

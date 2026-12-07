@@ -91,8 +91,9 @@ p { margin-bottom: 1rem; }
 .mobile-menu nav a:hover { background: var(--soft); }
 
 /* Shared controls. */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .8rem 1.35rem; background: var(--brand); border: 1px solid var(--brand); border-radius: 8px; color: var(--brand-text); font-size: .92rem; line-height: 1.4; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .18s ease, border-color .18s ease; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .8rem 1.35rem; background: var(--brand); border: 1px solid var(--brand); border-radius: 8px; color: var(--brand-text); font-size: .92rem; line-height: 1.4; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .12s ease; }
 .btn:hover { background: var(--brand-dark); border-color: var(--brand-dark); }
+.btn:active { transform: translateY(1px); }
 .btn-sm { min-height: 44px; padding: .6rem 1.1rem; font-size: .85rem; }
 .btn-ghost { background: transparent; border-color: #bfb8a5; color: var(--ink); }
 .btn-ghost:hover { background: var(--soft); border-color: var(--ink); }
@@ -595,6 +596,8 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
 .az-pay { display: grid; gap: .7rem; }
 .az-pay .btn { width: 100%; }
 .az-secure { display: flex; justify-content: center; align-items: center; gap: .4rem; margin: .8rem 0 0; font-size: .8rem; color: var(--muted); }
+.az-ask { margin: .45rem 0 0; text-align: center; font-size: .85rem; color: var(--muted); }
+.az-ask a { color: #665000; font-weight: 600; }
 .az-info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
 .az-info { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1.6rem; }
 .az-info h3 { font-size: 1.3rem; margin-bottom: 1rem; }
@@ -617,12 +620,25 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
 .az-closing p { color: #c9c1ad; }
 .az-closing .hero-actions { justify-content: center; }
 .az-closing :focus-visible, .az-details :focus-visible, .az-band :focus-visible { outline-color: var(--brand); }
-.az-sticky { display: none; }
+.az-sticky { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 45; display: flex; align-items: center; gap: 1.25rem; padding: .8rem .8rem .8rem 1.25rem; background: rgba(26, 24, 16, .97); border-radius: 14px; color: #faf9f6; text-decoration: none; box-shadow: 0 14px 36px rgba(0, 0, 0, .28); transform: translateY(calc(100% + 2rem)); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.az-sticky.is-visible { transform: none; visibility: visible; }
+.az-sticky small { display: block; color: #c9c1ad; font-size: .72rem; }
+.az-sticky strong { font-size: .98rem; }
+.az-sticky:hover .btn { background: var(--brand-dark); border-color: var(--brand-dark); }
+.az-sticky:focus-visible { outline-color: var(--brand); }
+@media (hover: hover) {
+  .btn-lg:not(.btn-outline):not(.btn-ghost):hover { box-shadow: 0 8px 22px rgba(212, 168, 15, .35); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn, .az-sticky { transition: none; }
+  .btn:active { transform: none; }
+}
 
 @media (max-width: 1000px) {
   .az-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .az-reserve-grid { grid-template-columns: 1fr; gap: 1rem; }
   .az-reserve-intro { position: static; }
+  .az-sticky { left: 0; right: 0; bottom: 0; justify-content: space-between; gap: 1rem; padding: .7rem 1.1rem calc(.7rem + env(safe-area-inset-bottom)); border-radius: 0; box-shadow: 0 -8px 24px rgba(0, 0, 0, .2); transform: translateY(110%); }
   .az-meet-grid { gap: 2.5rem; }
 }
 @media (max-width: 860px) {
@@ -643,10 +659,6 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
   .az-package-head, .az-package-body { padding: 1.4rem; }
   .az-faq summary { font-size: 1.02rem; padding: 1rem 1.15rem; }
   .az-faq details p { padding: 0 1.15rem 1.1rem; }
-  .az-sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1.1rem calc(.7rem + env(safe-area-inset-bottom)); background: rgba(26, 24, 16, .97); color: #faf9f6; text-decoration: none; box-shadow: 0 -8px 24px rgba(0, 0, 0, .2); transform: translateY(110%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
-  .az-sticky.is-visible { transform: none; visibility: visible; }
-  .az-sticky small { display: block; color: #c9c1ad; font-size: .72rem; }
-  .az-sticky strong { font-size: .98rem; }
 }
 
 /* Responsive rules stay together so mobile never depends on a later override. */
@@ -966,10 +978,11 @@ footer :focus-visible, .hero :focus-visible, .arizona-hero :focus-visible { outl
                   <div class="az-price-row" id="room-double"><div><strong>Double Room</strong><small>Per person, sharing with a roommate</small></div><span class="az-price">$4,500</span></div>
                 </div>
                 <div class="az-pay">
-                  <a class="btn btn-lg" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6871992" target="_blank" rel="noopener noreferrer" data-room="Single Room" data-price="5500" aria-describedby="room-single">Pay for a Single Room</a>
-                  <a class="btn btn-lg btn-outline" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6958895" target="_blank" rel="noopener noreferrer" data-room="Double Room" data-price="4500" aria-describedby="room-double">Pay for a Double Room</a>
+                  <a class="btn btn-lg" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6871992" target="_blank" rel="noopener noreferrer" data-room="Single Room" data-price="5500" aria-describedby="room-single">Reserve My Single Room</a>
+                  <a class="btn btn-lg btn-outline" href="https://coachingwithdralicia.teachable.com/purchase?product_id=6958895" target="_blank" rel="noopener noreferrer" data-room="Double Room" data-price="4500" aria-describedby="room-double">Reserve My Double Room</a>
                 </div>
                 <p class="az-secure"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Secure checkout through Teachable</p>
+                <p class="az-ask">Not sure which room is right for you? <a href="mailto:yaya@coachingwithdralicia.org" target="_blank" rel="noopener noreferrer">Ask Yaya</a> before you book.</p>
               </div>
             </div>
           </article>

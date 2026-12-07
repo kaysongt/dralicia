@@ -32,7 +32,7 @@ class ArizonaBookingTests(unittest.TestCase):
             link = re.search(r'<a [^>]*href="' + re.escape(url) + '"[^>]*>([^<]*)</a>', self.reserve)
             self.assertIsNotNone(link, url)
             tag = link.group(0)
-            self.assertEqual(link.group(1), f'Pay for a {name}')
+            self.assertEqual(link.group(1), f'Reserve My {name}')
             self.assertIn(f'data-room="{name}"', tag)
             self.assertIn(f'data-price="{amount}"', tag)
             self.assertIn(f'aria-describedby="room-{key}"', tag)
@@ -53,7 +53,7 @@ class ArizonaBookingTests(unittest.TestCase):
         self.assertIn('href="#reserve">Reserve</a>', self.page)
         self.assertIn('<a class="az-sticky" id="az-sticky" href="#reserve">', self.page)
         self.assertGreaterEqual(self.page.count('href="#reserve"'), 8)
-        self.assertIn('href="/arizona-retreat.html#reserve">Reserve Your Room</a>', self.home)
+        self.assertIn('href="/arizona-retreat.html#reserve">Reserve My Room</a>', self.home)
 
     def test_prices_match_everywhere_they_appear(self):
         faq = section(self.page, '<section class="section az-faq-section" id="questions"')
