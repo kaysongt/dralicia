@@ -45,16 +45,6 @@ async function refreshCount() {
   } catch { count.hidden = true; }
 }
 
-if (config.checkoutUrl) {
-  try {
-    const checkout = new URL(config.checkoutUrl);
-    if (checkout.protocol === 'https:' && checkout.hostname === 'coachingwithdralicia.teachable.com') {
-      document.getElementById('booking-link').href = checkout.href;
-      document.getElementById('booking-link-wrap').hidden = false;
-    }
-  } catch { /* Keep pre-launch state for an invalid checkout URL. */ }
-}
-
 fields.disabled = false;
 if (endpoint) {
   document.getElementById('form-instructions').textContent = 'Enter your contact details to join the Arizona retreat priority list. All fields are required.';

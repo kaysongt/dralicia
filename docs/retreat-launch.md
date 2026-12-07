@@ -5,7 +5,7 @@
 - Permanent homepage Arizona banner; both retreat editions are accessible on mobile and desktop.
 - Arizona details and priority-list URL: https://draliciawatkins.com/arizona-retreat.html#priority-list
 - Desert BLOOM Wellness Retreat, May 13–17, 2027 at CIVANA, Carefree, AZ. Event capacity: 12 guests.
-- Price: **not set.** All public pricing was removed on Oct 11, 2026 at the client’s request. Do not republish any price until Dr. Alicia confirms it.
+- Price (confirmed by the retreat team, Dec 7, 2026): **Single Room $5,500; Double Room $4,500 per person.** Shown in the Arizona page’s “Reserve your place” section (`#reserve`), its FAQ, and the homepage retreat feature. Change all three together.
 - Arizona contact: yaya@coachingwithdralicia.org, (503) 995-0491 (call). Yasmeen’s (832) 736-1443 stays in the site footer only.
 - Existing Costa Rica dates, pricing, reservation links, appointment embeds, and shopping integrations are preserved.
 - Both pages link to https://cozydigital.org.
@@ -17,7 +17,20 @@ The first/last-name/email form prepares an email addressed to the retreat contac
 
 Automated saving (Google Sheet + email to Yaya on every signup) is **ready but not deployed**. See `integrations/priority-list/README.md` for the prepared private Google Sheets/Apps Script backend. Before promoting automated signup, deploy it, reconcile prior email requests, configure `priorityListEndpoint` in the inline config of `arizona-retreat.html`, and verify a submission end to end. Never subtract interest-list entries from the 12 paid spaces.
 
-## Teachable — not configured in this update
+## Teachable payment links — live on the site Dec 7, 2026
+
+Supplied by Yasmeen. They take payment only; the team reserves each guest’s CIVANA room separately in the backend.
+
+| Room | Price | Checkout link |
+| --- | --- | --- |
+| Single Room | $5,500 | https://coachingwithdralicia.teachable.com/purchase?product_id=6871992 |
+| Double Room | $4,500 per person | https://coachingwithdralicia.teachable.com/purchase?product_id=6958895 |
+
+The links are plain anchors in `arizona-retreat.html` (no JavaScript toggle). Double-room guests each pay separately, then email Yaya their roommate’s name. The priority-list form stays on the page for visitors not ready to book.
+
+**Before launch:** the Arizona Retreat product was still in draft on Dec 7, and both links returned 404 until Yasmeen switches it to Published on Teachable. After publishing, open each link and confirm the product name and price on the checkout page.
+
+## Teachable — original setup notes (Sept 2026)
 
 The connected browser's Teachable sign-in remained on Cloudflare security verification. No course, billing, enrollment, or payment settings were changed; no new checkout URL was obtained.
 
@@ -28,7 +41,7 @@ The connected browser's Teachable sign-in remained on Cloudflare security verifi
 5. Inspect actual checkout capabilities. Current official documentation marks custom checkout fields as **coming soon**, rather than generally available. Do not claim custom room/package intake has been added directly to billing. If unavailable, agree a supported pre-checkout intake flow and link records with the same purchase email.
 6. Proposed intake fields, to confirm against actual packages: attendee full name; purchase email; package preference; room preference; roommate name if applicable; additional attendee name(s) if multiple attendees are permitted. Do not invent room categories or sell additional attendees without capacity handling.
 7. Copy the new pricing-plan checkout URL. Verify product name, the confirmed total before any disclosed taxes, cap, intake, and payment methods. Do not make a real purchase as a test without authorization.
-8. Add the verified school checkout URL to `checkoutUrl` in `src/retreat-config.js`. It enables the Arizona booking button; it never alters Costa Rica links.
+8. Done Dec 7, 2026: the two room checkout links are in the `#reserve` section of `arizona-retreat.html` (the old `checkoutUrl` setting was removed).
 
 ## Official references checked September 21, 2026
 

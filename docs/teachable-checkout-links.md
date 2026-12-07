@@ -40,10 +40,18 @@ retreat start date.
 
 ## Arizona
 
-No Arizona products exist on that page. Every product above is Costa Rica
-(December 17–21, 2026, Los Sueños Marriott). `retreatConfig.checkoutUrl` in
-`src/retreat-config.js` stays empty until Arizona products are created in
-Teachable and their checkout tested.
+Every product above is Costa Rica (December 17–21, 2026, Los Sueños
+Marriott). The Desert BLOOM (Arizona) products were created separately and
+supplied by Yasmeen on Dec 7, 2026; they are payment-only, and the team
+reserves rooms in the backend:
+
+| Button | Product ID | Price |
+| --- | --- | --- |
+| Pay for a Single Room | `6871992` | $5,500 |
+| Pay for a Double Room | `6958895` | $4,500 per person |
+
+Both returned 404 on Dec 7 because the product was still in draft; they
+should open checkout once it is set to Published in Teachable.
 
 ## Verification note
 
