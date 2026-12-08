@@ -128,7 +128,7 @@ biggest single change available.
 more likely to agree to a bigger one later
 ([Freedman and Fraser 1966](https://pubmed.ncbi.nlm.nih.gov/5969145/)).
 Replications are mixed ([overview](https://www.simplypsychology.org/compliance.html)).
-*Evidence: moderate.* The priority list, "Ask Yaya" and a free info call are
+*Evidence: moderate.* The "Talk to our team" link and a free info call are
 the retreat's small first steps.
 
 **9. Flexibility sells.** Adding flexible cancellation was reported to lift
@@ -161,8 +161,8 @@ line with a padlock under the buttons covers this.
 - Checkout buttons now read **Reserve My Single Room** and **Reserve My Double
   Room**, not "Pay for a ...". The "Pay in full" label and prices stay beside
   them.
-- An **"Ask Yaya"** line sits right under the buttons ("Not sure which room is
-  right for you? Ask Yaya before you book."), like Contact Host and Ask a
+- A **"Talk to our team"** line sits right under the buttons ("Not sure which room is
+  right for you? Talk to our team before you book."), like Contact Host and Ask a
   Question on the marketplaces.
 - On computers, a **floating price card** ("From $4,500 per person ·
   Reserve") appears in the bottom-right corner once you scroll past the
